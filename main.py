@@ -17,7 +17,7 @@ from pathlib import Path
 
 # The entry text for this version.  It is written out verbatim, so
 # the wording here is exactly what a reader of entry.txt will see.
-TEXT = 'Golden Hour, 10 ml roller (drops; use fragrance oils/accords sold for perfume): carrier 8 ml jojoba. Base: musk 6, vanilla 4, cedar 3, blackberry 2. Heart: jasmine 6, lily-of-the-valley 5, tuberose 4, freesia 3, rose 3, orchid 2, plum 2, violet 2. Top: pear 4, melon 3, magnolia 3, peach 3, mandarin 2, bergamot 2. Add base to the bottle, then heart, then top; cap and roll gently 20 times, never shake hard. Rest 10 days in the dark, rolling once daily; if a note shouts after day 10, add 1 ml jojoba and wait 48 hours before judging again. Patch-test one drop inside the elbow for 24 hours; stop if it itches or reddens, and never apply undiluted oils.'
+TEXT = "Three-Checkpoint Gold, 30.0 g spray: perfumer's alcohol 24.0 g; concentrate 6.0 g weighed on a 0.01 g scale. Base 1.80 g: musk 0.70, vanilla 0.50, cedar 0.40, blackberry 0.20. Heart 2.70 g: jasmine 0.60, lily-of-the-valley 0.50, tuberose 0.40, freesia 0.30, rose 0.40, orchid 0.20, plum 0.20, violet 0.10. Top 1.50 g: pear 0.35, melon 0.30, magnolia 0.25, peach 0.25, mandarin 0.20, bergamot 0.15. Stir base into alcohol, add heart, then top last; seal and macerate 14 days dark, swirling daily for 7 days. Checkpoint rule: smell on day 7 and 14 only; adjust at most 0.10 g total, then rest 48 hours. Keep away from flame; patch-test 24 hours and obey any lower supplier/IFRA limit on the label."
 
 
 # Guard rails for the entry text.  The lower bound catches an
