@@ -8,6 +8,7 @@ is where the make.fun runner expects to find the finished entry.
 The recipe itself lives in the ``TEXT`` constant below.  Keeping it
 as one plain string makes each revision easy to review: a new
 version only changes that constant, never the writing machinery.
+Final entered version: the 50.0 g kitchen-scale specification.
 """
 
 import os
