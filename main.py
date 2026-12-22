@@ -17,7 +17,7 @@ from pathlib import Path
 
 # The entry text for this version.  It is written out verbatim, so
 # the wording here is exactly what a reader of entry.txt will see.
-TEXT = "Three-Checkpoint Gold, 30.0 g spray: perfumer's alcohol 24.0 g; concentrate 6.0 g weighed on a 0.01 g scale. Base 1.80 g: musk 0.70, vanilla 0.50, cedar 0.40, blackberry 0.20. Heart 2.70 g: jasmine 0.60, lily-of-the-valley 0.50, tuberose 0.40, freesia 0.30, rose 0.40, orchid 0.20, plum 0.20, violet 0.10. Top 1.50 g: pear 0.35, melon 0.30, magnolia 0.25, peach 0.25, mandarin 0.20, bergamot 0.15. Stir base into alcohol, add heart, then top last; seal and macerate 14 days dark, swirling daily for 7 days. Checkpoint rule: smell on day 7 and 14 only; adjust at most 0.10 g total, then rest 48 hours. Keep away from flame; patch-test 24 hours and obey any lower supplier/IFRA limit on the label."
+TEXT = "Sunlit Gold, 50.0 g bottle (weigh on a 0.1 g kitchen scale): perfumer's alcohol 40.0 g; fragrance concentrate 10.0 g. Base 3.0 g: musk 1.2, vanilla 0.8, cedar 0.7, blackberry 0.3. Heart 4.5 g: jasmine 1.0, lily-of-the-valley 0.8, tuberose 0.7, freesia 0.5, rose 0.6, orchid 0.3, plum 0.3, violet 0.3. Top 2.5 g: pear 0.6, melon 0.5, magnolia 0.4, peach 0.4, mandarin 0.3, bergamot 0.3. Pour base into the alcohol and stir 30 seconds, add the heart and stir again, then add the top last and seal at once. Macerate 14 days in a dark cupboard, swirling once daily for the first 7 days, then rest 48 hours before first wear. Stop rule: if any supplier/IFRA label limit is lower, that limit wins; patch-test inside the elbow for 24 hours, keep away from flame, and never wear the concentrate undiluted."
 
 
 # Guard rails for the entry text.  The lower bound catches an
